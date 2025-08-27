@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/My-Portfolio/static/css/main.5973c34b.css",
+    "main.js": "/My-Portfolio/static/js/main.c4950558.js",
+    "static/media/CareerCompass.png": "/My-Portfolio/static/media/CareerCompass.4924667507c18e7d0245.png",
+    "static/media/audioPhile.png": "/My-Portfolio/static/media/audioPhile.59324553afeef0a9c3a2.png",
+    "static/media/typescript.png": "/My-Portfolio/static/media/typescript.d362ac9034fd59687ef3.png",
+    "static/media/412351473_394017396487168__n.webp": "/My-Portfolio/static/media/412351473_394017396487168_7595375978997445629_n.e783cc0222e5c7363bf2.webp",
+    "static/media/pngwing.com (4).png": "/My-Portfolio/static/media/pngwing.com (4).3549d9e451d7abb96934.png",
+    "static/media/my-resume.pdf": "/My-Portfolio/static/media/my-resume.6dca28123d765ed3c519.pdf",
+    "static/media/hoobank.webp": "/My-Portfolio/static/media/hoobank.e76ecfec0cc2974b7b02.webp",
+    "static/media/pngwing.com (3).png": "/My-Portfolio/static/media/pngwing.com (3).cb0fcc269e8250f3551b.png",
+    "static/media/pngwing.com (html).png": "/My-Portfolio/static/media/pngwing.com (html).1d7b133e22ffe4829da6.png",
+    "static/media/react.png": "/My-Portfolio/static/media/react.80045de70681e3171446.png",
+    "static/media/next.png": "/My-Portfolio/static/media/next.ab8293c95faf26dc5e3e.png",
+    "static/media/pngwing.com (2).png": "/My-Portfolio/static/media/pngwing.com (2).6aebf6ec92ec8ea44e4d.png",
+    "static/media/pngwing.com (js).png": "/My-Portfolio/static/media/pngwing.com (js).f440b6de2ac7ba29e8e7.png",
+    "static/media/pngwing.com (1).png": "/My-Portfolio/static/media/pngwing.com (1).590f255d949e1a9a0f9d.png",
+    "static/media/pngwing.com (5).png": "/My-Portfolio/static/media/pngwing.com (5).1e7800226257cf0a44bf.png",
+    "static/media/hand.svg": "/My-Portfolio/static/media/hand.330b49cc7cd3bedaa20e738eb0d42fc1.svg",
+    "static/media/files.svg": "/My-Portfolio/static/media/files.d6e358c5e2215011198994ebe1d60155.svg",
+    "static/media/send.svg": "/My-Portfolio/static/media/send.3275c56a29a24fd53507d2cb755cd976.svg",
+    "static/media/scroll.svg": "/My-Portfolio/static/media/scroll.083a8933455e8ad6b49dac04b76dcfae.svg",
+    "index.html": "/My-Portfolio/index.html",
+    "main.5973c34b.css.map": "/My-Portfolio/static/css/main.5973c34b.css.map",
+    "main.c4950558.js.map": "/My-Portfolio/static/js/main.c4950558.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5973c34b.css",
+    "static/js/main.c4950558.js"
+  ]
+}
